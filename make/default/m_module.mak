@@ -6,11 +6,11 @@
 ###############################################################################
 
 #------------------------- Module information --------------------------------#
-MODULE_NAME            = M_hs
-MODULE_PATH            = source
-MODULE_HEADER_PATH     = interface
-MODULE_STATUS          = public
-PRE_COMPILE_VARIANT    = default
+MODULE_NAME            	= M_hs
+MODULE_SOURCES_PATH    	= source
+CC_INCLUDE_PRIVATE_PATH	= interface
+MODULE_STATUS          	= public
+PRE_COMPILE_VARIANT    	= default
 
 #---------------------------------------------------------------------------------------------------------------------------#
 # Objects - TLE92104 driver files
